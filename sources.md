@@ -43,6 +43,7 @@ Do not add Slack channels, internal Drive documents, or Resource Hub links to th
 
 ## Coverage rules
 
+- For RSS-capable sources (Lenny's Newsletter, UX Collective, NN/g when its feed works), fetch and parse the raw feed XML with its publication dates before classifying the source. Never classify from a rendered, summarized, or truncated feed view — that path once hid dated in-range items behind a false `needs manual review`.
 - Audit every source row for the target Monday–Sunday date range.
 - Prefer official source URLs. Third-party coverage may be used for discovery but not as the final link when an official page exists.
 - Mark each source as `included`, `no new UX-relevant update`, `access blocked`, or `needs manual review` in the run summary.

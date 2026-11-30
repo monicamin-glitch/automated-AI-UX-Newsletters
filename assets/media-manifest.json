@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-23T03:24:08.634Z",
+  "generatedAt": "2026-11-30T05:43:15.309Z",
   "purpose": "Pre-publish media decisions for the AI x Design Weekly website.",
   "policy": {
     "preferred": [
@@ -15,14 +15,165 @@
     ]
   },
   "summary": {
-    "cards": 259,
+    "cards": 270,
     "errors": 0,
-    "warnings": 55,
+    "warnings": 59,
     "counts": {
-      "embedded-img": 259
+      "embedded-img": 270
     }
   },
   "entries": [
+    {
+      "title": "Figma's agent is now in FigJam and Slides",
+      "source": "Figma",
+      "date": "November 23",
+      "url": "https://www.figma.com/blog/introducing-figma-agent-in-figjam-and-slides/",
+      "mediaSource": "embedded-img",
+      "localImage": "assets/week48/01-figma-agent-figjam-slides.png",
+      "youtubeId": "",
+      "dimensions": "1200x672",
+      "sizeBytes": 540493,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "title": "Claude can now install artifacts as desktop apps",
+      "source": "Anthropic / Claude",
+      "date": "November 24",
+      "url": "https://support.claude.com/en/articles/12138966-release-notes",
+      "mediaSource": "embedded-img",
+      "localImage": "assets/week48/03-claude-artifact-apps.svg",
+      "youtubeId": "",
+      "dimensions": "1200x675",
+      "sizeBytes": 787,
+      "status": "warning",
+      "issues": [
+        "Generated SVG title-card media. Prefer a source-native hero, screenshot, or cached OG image for public cards."
+      ]
+    },
+    {
+      "title": "How I cut Claude tokens by up to 95% in product design and improved design quality",
+      "source": "UX Collective",
+      "date": "November 28",
+      "url": "https://uxdesign.cc/how-i-cut-claude-tokens-by-up-to-95-in-product-design-and-improved-design-quality-d9dc7cec148f",
+      "mediaSource": "embedded-img",
+      "localImage": "assets/week48/06-uxc-claude-tokens.png",
+      "youtubeId": "",
+      "dimensions": "1000x608",
+      "sizeBytes": 21369,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "title": "GPT-6.2 arrives in the ChatGPT chat tab",
+      "source": "OpenAI",
+      "date": "November 23",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "mediaSource": "embedded-img",
+      "localImage": "assets/week48/02-openai-gpt62.svg",
+      "youtubeId": "",
+      "dimensions": "1200x675",
+      "sizeBytes": 773,
+      "status": "warning",
+      "issues": [
+        "Generated SVG title-card media. Prefer a source-native hero, screenshot, or cached OG image for public cards."
+      ]
+    },
+    {
+      "title": "Claude connectors gain two-way file transfer; monthly recap leaves beta",
+      "source": "Anthropic / Claude",
+      "date": "November 24",
+      "url": "https://support.claude.com/en/articles/12138966-release-notes",
+      "mediaSource": "embedded-img",
+      "localImage": "assets/week48/04-claude-file-transfer.svg",
+      "youtubeId": "",
+      "dimensions": "1200x675",
+      "sizeBytes": 785,
+      "status": "warning",
+      "issues": [
+        "Generated SVG title-card media. Prefer a source-native hero, screenshot, or cached OG image for public cards."
+      ]
+    },
+    {
+      "title": "Figma Make Tutorial: From Prompt to Prototype",
+      "source": "YouTube",
+      "date": "November 25",
+      "url": "https://www.youtube.com/watch?v=ZoNDE9AgxV4",
+      "mediaSource": "embedded-img",
+      "localImage": "assets/week48/05-youtube-figma-make-tutorial.jpg",
+      "youtubeId": "",
+      "dimensions": "1280x720",
+      "sizeBytes": 46641,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "title": "Gemini 4 Neon beat GPT-6.2 and Claude in my 25-task AI benchmark",
+      "source": "Lenny’s Newsletter",
+      "date": "November 25",
+      "url": "https://www.lennysnewsletter.com/p/gemini-4-neon-beat-gpt-62-and-claude",
+      "mediaSource": "embedded-img",
+      "localImage": "assets/week48/10-lenny-gemini-neon-benchmark.jpg",
+      "youtubeId": "",
+      "dimensions": "728x364",
+      "sizeBytes": 45735,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "title": "Designing for the AI agent customer",
+      "source": "UX Collective",
+      "date": "November 24",
+      "url": "https://uxdesign.cc/designing-ux-for-agentic-commerce-digital-marketing-for-personal-ai-agents-c8c99e1b0b37",
+      "mediaSource": "embedded-img",
+      "localImage": "assets/week48/07-uxc-agent-customer.jpg",
+      "youtubeId": "",
+      "dimensions": "1000x666",
+      "sizeBytes": 229358,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "title": "What working with AI is doing to us",
+      "source": "UX Collective",
+      "date": "November 28",
+      "url": "https://uxdesign.cc/what-working-with-ai-is-doing-to-us-c0df05190b66",
+      "mediaSource": "embedded-img",
+      "localImage": "assets/week48/08-uxc-working-with-ai.png",
+      "youtubeId": "",
+      "dimensions": "1000x1000",
+      "sizeBytes": 51676,
+      "status": "warning",
+      "issues": [
+        "Unusual card aspect ratio: 1.00."
+      ]
+    },
+    {
+      "title": "The end of the interface is the beginning of design",
+      "source": "UX Collective",
+      "date": "November 28",
+      "url": "https://uxdesign.cc/the-end-of-the-interface-is-the-beginning-of-design-69752781d066",
+      "mediaSource": "embedded-img",
+      "localImage": "assets/week48/09-uxc-end-of-interface.png",
+      "youtubeId": "",
+      "dimensions": "1023x765",
+      "sizeBytes": 49985,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "title": "Coding is solved—now what do we do? | Simon Willison",
+      "source": "Lenny’s Newsletter",
+      "date": "November 29",
+      "url": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
+      "mediaSource": "embedded-img",
+      "localImage": "assets/week48/11-lenny-simon-willison.jpg",
+      "youtubeId": "",
+      "dimensions": "1200x600",
+      "sizeBytes": 118893,
+      "status": "ok",
+      "issues": []
+    },
     {
       "title": "Can AI Generate Good Designs from Raw User Data?",
       "source": "Nielsen Norman Group",

@@ -1,5 +1,18 @@
 # Update Notes
 
+## 2026-11-30
+
+### Week 48 refresh
+
+- Promoted Week 48 (November 23–29, 2026) to Latest Week from the published Week 47 baseline. Archived Week 47 intact as `week-report-2026-W47`. Resources Hub and Learning Plan were preserved. First refresh run from the Cursor workspace after the migration commit.
+- Internal cards: Claude Desktop company-wide rollout (#ai-for-ux), BUI Playground designer workshop (#design), Fabric self-service MCP onboarding (#genai_engineering), Claude Desktop spend tiers (#genai_engineering), skills.booking.com sunset (#genai_engineering), Cursor pilot kickoff and model set (#cursor_ai_cost_saving_pilot_program), first pilot-day feedback (#cursor_ai_cost_saving_pilot_program), onboard-online-eval skill (#ai-studio-updates), three Gemini voice/agentic models in the gateway (#ai-gateway-updates), and the Shanghai AI+ Summit agenda with workshops (#dev-china).
+- Popular topics, ranked by mentions then channel spread: Agent Fabric (16, 4 channels), Claude Desktop (15, 4), Cursor Pilot (8, 3), Skills Catalog Migration (4, 3), AI+ Summit Shanghai (4, 2).
+- External cards: Figma agent in FigJam and Slides, Claude artifacts install as desktop apps, UX Collective Claude token-cutting practice, GPT-6.2 in the chat tab, Claude connector file transfer + monthly recap, Figma Make prompt-to-prototype tutorial, Lenny’s Gemini 4 Neon 25-task benchmark, UX Collective agent-customer essay, UX Collective working-with-AI essays, UX Collective end-of-the-interface essay, and Lenny’s Simon Willison episode. Top 3 are the Figma agent, Claude artifact apps, and the Claude token-cutting practice.
+- Checked with no qualifying new card: #mp-tpch-ai-guild-weekly, #design-language, and #conversational-ai-traveller-all-ux had no in-range messages; #design-systems and #design had no AI items beyond the included workshop; #fabric-support remained support traffic. #ai-design-curriculum was not found as a public channel. Watchlist items (System 1 approval, Qwen3/DeepSeek gateway models, PagerDuty MCP, ContextRS MCP Apps, bllama desktop, codemode share, Selling-to-the-Agent role-play, Cursor Shanghai visit, model-recommendation registry, bpage-bdx-refresh) scored below this week's cutoff.
+- External sources with no new qualifying card: Google Stitch (Rapid Nov 11 and Loop Nov 18 predate the week), Miro (Nov 27 sticky-note updates are not AI), Bolt (no in-range release), NN/g (in-range items are not AI-related), and Google PAIR (evergreen). Lenny's Community Wisdom (Nov 28, subscriber roundup) and OpenClaw for executives (Nov 23, duplicate episode/article) were reviewed and skipped. Google Design's "The Next Interface" could not be date-verified; OpenAI's Chat/Work limit merge has no official page yet.
+- Public cards keep newsletter summaries. Verified parent messages are stored in the private Week 48 checkpoint.
+- Added `scripts/check-source-coverage.mjs`, a pre-preview coverage gate: RSS sources are cross-checked against the checkpoint so every in-range feed item is either a card or an explicitly documented skip, and dated items can no longer hide behind a `needs manual review` classification. Added the gate to `digest.md`, `sources.md`, and `AGENTS.md` after Lenny's items were initially missed this week.
+
 ## 2026-11-23
 
 ### Week 47 refresh

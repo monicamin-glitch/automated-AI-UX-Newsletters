@@ -96,6 +96,16 @@ Recovery:
 - if Slack access is unavailable, checkpoint External Updates without inventing internal content;
 - if Google Doc append fails after the website publishes, record the failure and retry only that delivery step.
 
+### Pre-preview coverage gate
+
+Before handing a fetch or build to a human for preview, run:
+
+```bash
+node scripts/check-source-coverage.mjs --checkpoint drafts/weekly-cards-YYYY-MM-DD.json
+```
+
+The gate cross-checks every RSS-capable source against the checkpoint: each in-range feed item must be an external card or carry an explicit per-item skip note in the checkpoint coverage, and a source with dated in-range items must not remain classified as `needs manual review`. Resolve every reported error, or record the explicit skip, before handoff.
+
 ---
 
 ## Weekly output
