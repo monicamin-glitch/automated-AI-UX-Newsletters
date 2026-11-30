@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="bg" x1="0%" x2="100%" y1="0%" y2="100%">
+      <stop offset="0%" stop-color="#052e16"/>
+      <stop offset="100%" stop-color="#166534"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <circle cx="930" cy="240" r="94" fill="#bbf7d0" fill-opacity="0.18"/>
+  <circle cx="930" cy="240" r="56" fill="#ecfdf5" fill-opacity="0.48"/>
+  <rect x="978" y="286" width="78" height="16" rx="8" transform="rotate(45 978 286)" fill="#ecfdf5" fill-opacity="0.7"/>
+  <text x="84" y="126" fill="#bbf7d0" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700">OPENAI RELEASE NOTES</text>
+  <text x="84" y="236" fill="#f0fdf4" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="700">Search Across Chats,</text>
+  <text x="84" y="306" fill="#f0fdf4" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="700">Projects, and Files</text>
+  <text x="84" y="390" fill="#dcfce7" font-family="Arial, Helvetica, sans-serif" font-size="30">ChatGPT now lets people search one place across conversations,</text>
+  <text x="84" y="432" fill="#dcfce7" font-family="Arial, Helvetica, sans-serif" font-size="30">projects, images, and documents with content-type filters.</text>
+</svg>

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>Newsletter architecture and quality workflow</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#FBFAF9;color:#111;font-family:Arial,sans-serif}.slide{width:1600px;height:900px;padding:58px 72px;overflow:hidden}.eyebrow{font:16px monospace;letter-spacing:2px;color:#66645f;margin-bottom:16px}h1{font-size:52px;letter-spacing:-1.8px;font-weight:400;margin:0 0 14px} .intro{font-size:24px;color:#494846;margin:0}.architecture{display:grid;grid-template-columns:1fr 1fr 1fr;gap:22px;margin-top:32px}.box{border:1px solid #DCDBDA;border-radius:18px;padding:24px 26px;height:180px;background:#fff}.tag{font:14px monospace;letter-spacing:1px;color:#65625f;margin-bottom:12px}h2{font-size:27px;font-weight:500;margin:0 0 12px;letter-spacing:-.6px}.box p{font-size:20px;line-height:1.4;margin:0;color:#494846}.quality{margin-top:30px;background:#171918;color:#fff;border-radius:22px;padding:26px 26px 24px}.quality-head{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:22px}.quality-head h2{font-size:28px;margin:0}.quality-head span{font-size:17px;color:#c7cac5}.flow{display:grid;grid-template-columns:repeat(5,1fr);gap:22px}.step{position:relative;border-radius:13px;background:#2b2e2b;padding:18px;height:158px}.step:not(:last-child):after{content:'→';position:absolute;right:-19px;top:65px;color:#d9ddd7;font-size:24px}.step .tag{font-size:12px;color:#c4c9c2;margin-bottom:12px}.step h3{font-size:23px;font-weight:500;margin:0 0 11px;letter-spacing:-.5px}.step p{font-size:17px;line-height:1.4;margin:0;color:#d7dcd4}.step.gate{background:#B7EFB2;color:#142211}.gate .tag,.gate p{color:#2f492b}.step.human{background:#E2DDFD;color:#242036}.human .tag,.human p{color:#4e4865}.retry{font-size:17px;color:#b9c0b6;margin-top:18px}.retry b{color:#B7EFB2;font-weight:400}.bottom{display:grid;grid-template-columns:1.15fr 1fr;gap:32px;margin-top:25px}.bottom h3{font-size:21px;margin:0 0 9px;font-weight:500}.bottom p{font-size:18px;line-height:1.4;margin:0;color:#494846}.bottom .lesson{border-left:3px solid #E8400D;padding-left:20px}.foot{margin-top:22px;font-size:13px;color:#74716a;display:flex;justify-content:space-between}
+</style>
+<main class="slide">
+<div class="eyebrow">AI × UX NEWSLETTER / HOW IT WORKS</div>
+<h1>Shared rules. Saved content. Checks before sharing.</h1>
+<p class="intro">A repeatable workflow, with AI doing the preparation and people making editorial decisions.</p>
+<section class="architecture">
+<div class="box"><div class="tag">01 / SHARED RULES</div><h2>Define what good looks like</h2><p>Source lists, UX relevance and week boundaries.<br>Separate content, design and publishing rules.</p></div>
+<div class="box"><div class="tag">02 / SAVED DATA</div><h2>Keep each stage recoverable</h2><p>Weekly JSON → HTML + local media.<br>Keep archives, drafts and publication status.</p></div>
+<div class="box"><div class="tag">03 / PRODUCT LOGIC</div><h2>One digest, different views</h2><p>Latest week, archive, resources and learning.<br>Public summaries / Booking-only originals.</p></div>
+</section>
+<section class="quality">
+<div class="quality-head"><h2>The weekly quality workflow</h2><span>Website publication → Slack review → approved highlights</span></div>
+<div class="flow">
+<div class="step"><div class="tag">EDITORIAL REVIEW</div><h3>Recheck coverage</h3><p>Every configured source.<br>Verify dates, relevance<br>and missing updates.</p></div>
+<div class="step"><div class="tag">AUTOMATED CHECKS</div><h3>Validate &amp; publish</h3><p>Dates, fields, links, media.<br>Separate public and<br>Booking-only outputs.</p></div>
+<div class="step gate"><div class="tag">READINESS GATE</div><h3>Recheck publication</h3><p>Published status + B.Pages.<br>Matching week, range<br>and content fingerprint.</p></div>
+<div class="step"><div class="tag">REVIEW PREPARATION</div><h3>Prepare Slack picker</h3><p>Read the website content.<br>Create numbered<br>candidates for selection.</p></div>
+<div class="step human"><div class="tag">HUMAN DECISION</div><h3>Select &amp; approve</h3><p>Choose highlights.<br>Preview the Canvas.<br>Approve, then share.</p></div>
+</div>
+<div class="retry"><b>Gate fails → fix and rerun the relevant stage.</b> Also confirm the week is the one intended for this run.</div>
+</section>
+<section class="bottom">
+<div><h3>Tests support product changes</h3><p>Parser, page and browser tests exist. Weekly finalization runs focused validations; Learning Plan mode adds its source and browser tests.</p></div>
+<div class="lesson"><h3>What the recheck caught</h3><p>Week 45: a second source audit found 3 missed external updates. The corrected edition grew from 15 to 18 cards.</p></div>
+</section>
+<div class="foot"><span>Architecture summary • Based on project rules and scripts • 20 November 2026</span><span>Coverage review is not fully automated. Some legacy test expectations need updating.</span></div>
+</main></html>

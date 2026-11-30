@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="620" viewBox="0 0 1560 620">
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10" fill="none" stroke="#777b75" stroke-width="1.5"/></marker>
+<style>text{font-family:Arial,sans-serif;fill:#20251f}.title{font-size:23px;font-weight:600}.body{font-size:19px;fill:#4b5148}.file{font-family:monospace;font-size:15px;fill:#62685e}.label{font-size:14px;font-weight:600;letter-spacing:1.5px;fill:#666d62}.line{fill:none;stroke:#777b75;stroke-width:2;marker-end:url(#arrow)}</style>
+</defs>
+<!-- Shared project instructions, independent from generated weekly data. -->
+<rect x="18" y="16" width="1524" height="138" rx="18" fill="#F6F5F3" stroke="#dadcd6"/>
+<text x="44" y="47" class="label">SHARED PROJECT RULES</text>
+<path d="M530 65V132M1035 65V132" stroke="#dadcd6"/>
+<text x="44" y="87" class="title">Sources &amp; relevance</text>
+<text x="44" y="117" class="file">sources.md · slack-spotlight.md</text>
+<text x="556" y="87" class="title">Product behaviour &amp; design</text>
+<text x="556" y="117" class="file">design-spec.md · resources-hub.md</text>
+<text x="1060" y="87" class="title">Execution &amp; approval</text>
+<text x="1060" y="117" class="file">digest.md · slack-weekly-bot.md</text>
+<path d="M780 155V189M134 189H1424" fill="none" stroke="#a4aa9e" stroke-width="1.5"/>
+<path d="M134 189V218M392 189V218M650 189V218M908 189V218M1166 189V218M1424 189V218" fill="none" stroke="#a4aa9e" stroke-width="1.5"/>
+<!-- The normal weekly publication and editorial review path. -->
+<g transform="translate(18 218)">
+<rect width="234" height="244" rx="17" fill="#fff" stroke="#d5d9d1"/>
+<text x="20" y="31" class="label">01 / SOURCE REVIEW</text>
+<text x="20" y="71" class="title">Collect &amp; recheck</text>
+<text x="20" y="108" class="body">Web sources + Slack</text>
+<text x="20" y="136" class="body">Full weekly coverage</text>
+<text x="20" y="164" class="body">Dates + UX relevance</text>
+<path d="M20 188H214" stroke="#e2e5de"/>
+<text x="20" y="220" class="file">Editorial review</text>
+</g>
+<g transform="translate(276 218)">
+<rect width="234" height="244" rx="17" fill="#fff" stroke="#d5d9d1"/>
+<text x="20" y="31" class="label">02 / SAVED DATA</text>
+<text x="20" y="71" class="title">Save weekly data</text>
+<text x="20" y="108" class="body">ISO week + summaries</text>
+<text x="20" y="136" class="body">Source links + dates</text>
+<text x="20" y="164" class="body">Retry from checkpoint</text>
+<path d="M20 188H214" stroke="#e2e5de"/>
+<text x="20" y="213" class="file">drafts/</text>
+<text x="20" y="233" class="file">weekly-cards-*.json</text>
+</g>
+<g transform="translate(534 218)">
+<rect width="234" height="244" rx="17" fill="#fff" stroke="#d5d9d1"/>
+<text x="20" y="31" class="label">03 / PRODUCT</text>
+<text x="20" y="71" class="title">Build &amp; validate</text>
+<text x="20" y="108" class="body">Latest + archive views</text>
+<text x="20" y="136" class="body">Dates, fields + links</text>
+<text x="20" y="164" class="body">Media + output checks</text>
+<path d="M20 188H214" stroke="#e2e5de"/>
+<text x="20" y="220" class="file">index.html + assets/</text>
+</g>
+<g transform="translate(792 218)">
+<rect width="234" height="244" rx="17" fill="#fff" stroke="#d5d9d1"/>
+<text x="20" y="31" class="label">04 / PUBLICATION</text>
+<text x="20" y="71" class="title">Publish website</text>
+<text x="20" y="108" class="body">Public summaries</text>
+<text x="20" y="136" class="body">B.Pages originals</text>
+<text x="20" y="164" class="body">Save publication status</text>
+<path d="M20 188H214" stroke="#e2e5de"/>
+<text x="20" y="213" class="file">weekly-refresh-</text>
+<text x="20" y="233" class="file">status.json</text>
+</g>
+<g transform="translate(1050 218)">
+<rect width="234" height="244" rx="17" fill="#B7EFB2" stroke="#8ec988"/>
+<text x="20" y="31" class="label">05 / READINESS GATE</text>
+<text x="20" y="71" class="title">Recheck status</text>
+<text x="20" y="108" class="body">Published + B.Pages</text>
+<text x="20" y="136" class="body">Match week + dates</text>
+<text x="20" y="164" class="body">Match fingerprint</text>
+<path d="M20 188H214" stroke="#96cd91"/>
+<text x="20" y="213" class="file">check-weekly-</text>
+<text x="20" y="233" class="file">refresh-ready.mjs</text>
+</g>
+<g transform="translate(1308 218)">
+<rect width="234" height="244" rx="17" fill="#E2DDFD" stroke="#c8c0ef"/>
+<text x="20" y="31" class="label">06 / SLACK REVIEW</text>
+<text x="20" y="71" class="title">Pick &amp; approve</text>
+<text x="20" y="108" class="body">Numbered Slack picker</text>
+<text x="20" y="136" class="body">Human selection</text>
+<text x="20" y="164" class="body">Canvas → approval</text>
+<path d="M20 188H214" stroke="#c8c0ef"/>
+<text x="20" y="220" class="file">Share after approval</text>
+</g>
+<path d="M253 340H274" class="line"/><path d="M511 340H532" class="line"/><path d="M769 340H790" class="line"/><path d="M1027 340H1048" class="line"/><path d="M1285 340H1306" class="line"/>
+<!-- Failure returns to the affected stage, instead of preparing a picker. -->
+<path d="M1167 464V493H652V465" class="line" stroke-dasharray="5 5"/>
+<rect x="801" y="481" width="231" height="25" fill="#FBFAF9" rx="8"/>
+<text x="817" y="500" font-size="16">If blocked: fix &amp; rerun</text>
+<rect x="18" y="529" width="1524" height="74" rx="15" fill="#F6F5F3" stroke="#dadcd6"/>
+<text x="42" y="558" font-size="19" font-weight="600">Testing supports changes</text>
+<text x="42" y="584" font-size="16" fill="#62685e">Parser, page and browser tests in tests/</text>
+<path d="M451 545V588" stroke="#dadcd6"/>
+<text x="476" y="558" font-size="18">Weekly finalizer: focused validations · Learning Plan mode: source + browser tests</text>
+<text x="476" y="584" font-size="16" fill="#62685e">Full test suite is not a weekly gate. Coverage review and intended-week confirmation still require judgment.</text>
+</svg>

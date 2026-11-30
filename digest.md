@@ -1,5 +1,7 @@
 # Weekly AI & Design Digest
 
+> Cursor migration note (2026-11-20): The primary working directory is `/Users/ymin/Documents/Cursor/UX AI newslettler/digest`. Legacy Codex automation IDs and timings below describe the previous workflow; activation in Cursor is unverified. This document change does not start a run, change a schedule, or authorize publication.
+
 Generate the weekly Booking.com AI × Design report for UX teams and publish it as a website.
 
 The report differentiates itself through Booking.com community activity first, followed by curated external industry news.
@@ -216,7 +218,7 @@ Append the approved digest to:
 Run the guarded finalizer:
 
 ```bash
-cd "/Users/ymin/claude_project/UX AI newslettler/digest" && node scripts/finalize-weekly-refresh.mjs --commit --push --publish-bpages --notify
+cd "/Users/ymin/Documents/Cursor/UX AI newslettler/digest" && node scripts/finalize-weekly-refresh.mjs --commit --push --publish-bpages --notify
 ```
 
 The finalizer must validate date buckets, summaries, media, Slack links, Git scope, B.Pages publication, and status output before the Slack picker may run.
@@ -356,7 +358,7 @@ If a previously published date range is wrong, correct only that week’s metada
 The guarded finalizer is the preferred publication path. For an explicitly approved emergency manual publication, update the existing artifact rather than creating a new one:
 
 ```bash
-/Users/ymin/.bpages/bin/bpages update 4de2388206 --content "/Users/ymin/claude_project/UX AI newslettler/digest/index.html"
+/Users/ymin/.bpages/bin/bpages update 4de2388206 --content "/Users/ymin/Documents/Cursor/UX AI newslettler/digest/index.html"
 ```
 
 Use `bpages login` if SSO authentication is required.

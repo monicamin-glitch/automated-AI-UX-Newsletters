@@ -5,3 +5,8 @@ automation-status/
 .worktrees/
 .superpowers/
 .env
+
+# Local Codex history archive and Cursor-local config. Do not commit.
+.cursor/
+# Local test/preview artifacts. Do not commit.
+preview/

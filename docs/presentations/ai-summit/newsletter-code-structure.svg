@@ -1,0 +1,24 @@
+<svg xml:space="preserve" xmlns="http://www.w3.org/2000/svg" width="704" height="379" viewBox="0 0 704 379">
+<defs><style>
+text{font-family:'Menlo','DejaVu Sans Mono',monospace;font-size:15px;fill:#e2e6eb}.tree{fill:#687485}.file{fill:#b7efb2}.folder{fill:#fff2a5}.comment{fill:#a8b2bf;font-size:14px}.flow{font-size:14px;fill:#d7dce4}
+</style></defs>
+<rect x=".5" y=".5" width="703" height="378" rx="14" fill="#191d24" stroke="#363c46"/>
+<path d="M1 39H703" stroke="#363c46"/>
+<circle cx="20" cy="20" r="4" fill="#ff8d92"/><circle cx="35" cy="20" r="4" fill="#f4d47e"/><circle cx="50" cy="20" r="4" fill="#9bd49d"/>
+<text x="72" y="25" style="font-size:13px;fill:#c0c8d4">digest/ — project structure</text>
+<text x="548" y="25" style="font-size:11px;fill:#96a3b4">SELECTED REAL FILES</text>
+<text x="23" y="69" class="folder">digest/</text>
+<text x="23" y="92"><tspan class="tree">├─ </tspan><tspan class="file">sources.md</tspan></text><text x="302" y="92" class="comment"># External sources + relevance</text>
+<text x="23" y="115"><tspan class="tree">├─ </tspan><tspan class="file">slack-spotlight.md</tspan></text><text x="302" y="115" class="comment"># Internal signals + selection rules</text>
+<text x="23" y="138"><tspan class="tree">├─ </tspan><tspan class="file">design-spec.md</tspan></text><text x="302" y="138" class="comment"># Product views + UI behaviour</text>
+<text x="23" y="161"><tspan class="tree">├─ </tspan><tspan class="file">digest.md</tspan></text><text x="302" y="161" class="comment"># Fetch / build / publish instructions</text>
+<text x="23" y="184"><tspan class="tree">├─ </tspan><tspan class="folder">drafts/</tspan></text><text x="302" y="184" class="comment"># Weekly JSON + Slack review drafts</text>
+<text x="23" y="207"><tspan class="tree">├─ </tspan><tspan class="file">index.html</tspan><tspan> + </tspan><tspan class="folder">assets/</tspan></text><text x="302" y="207" class="comment"># Website, archives + local media</text>
+<text x="23" y="230"><tspan class="tree">├─ </tspan><tspan class="folder">scripts/</tspan></text><text x="302" y="230" class="comment"># Validate, publish + readiness gate</text>
+<text x="23" y="253"><tspan class="tree">└─ </tspan><tspan class="folder">tests/</tspan></text><text x="302" y="253" class="comment"># Parser, page + browser checks</text>
+<path d="M23 271H681" stroke="#363c46"/>
+<text x="23" y="296" class="flow"><tspan fill="#8fa0b5">01 </tspan>fetch + source review → build → validate → publish</text>
+<rect x="51" y="308" width="64" height="22" rx="4" fill="#31462f"/>
+<text x="23" y="324" class="flow"><tspan fill="#8fa0b5">02 </tspan><tspan fill="#b7efb2">recheck</tspan> → Slack picker → select → Canvas → approve → share</text>
+<text x="23" y="355" class="comment"># Save checkpoints. Retry the stage that needs attention.</text>
+</svg>

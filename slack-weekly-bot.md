@@ -1,5 +1,7 @@
 # Slack Weekly Highlights Bot
 
+> Cursor migration note (2026-11-20): The primary working directory is `/Users/ymin/Documents/Cursor/UX AI newslettler/digest`. Legacy Codex automation IDs and timings below describe the previous workflow; activation in Cursor is unverified. This document change does not start a run, change a schedule, or authorize publication.
+
 Use this workflow to publish a simplified weekly AI x UX highlight into an internal UX Slack channel after manual approval.
 
 The website content sources are now separated by responsibility:
@@ -43,11 +45,11 @@ Use `SLACK_PICKER_CHANNEL_ID` for the collaborative approval picker. `SLACK_REVI
 
 ## Weekly Workflow
 
-The main newsletter website refresh runs every Monday at 10:00. Generate the Slack highlights draft only after that refresh has completed and `automation-status/weekly-refresh-status.json` says `status: "published"`, so the picker uses the newly published ISO calendar week from B.Pages. The recommended Slack draft window is Monday around 11:30 to leave room for source fetching, media preparation, GitHub push, and B.Pages publishing.
+The intended newsletter website refresh time is Monday at 10:00 (Asia/Shanghai); the previous Codex schedule does not establish that a Cursor schedule is active. Generate the Slack highlights draft only after that refresh has completed and `automation-status/weekly-refresh-status.json` says `status: "published"`, so the picker uses the newly published ISO calendar week from B.Pages. The recommended Slack draft window is Monday around 11:30 to leave room for source fetching, media preparation, GitHub push, and B.Pages publishing.
 
 For the next weekly share, use the Canvas version represented by `https://booking.enterprise.slack.com/docs/T0AMUUBC7/F0BEHNEPZT9`: two columns for Internal Slack updates and External AI updates, concise headlines, one `Why UXers care` line per item, direct Slack message links for internal items, source links/media-preview links for external items, and an `SH` title prefix.
 
-The active Codex automation for the Monday picker is `weekly-ai-ux-slack-highlights-picker`. It runs after the website refresh and sends the complete candidate picker to the review group chat `C0BJTN197PH`. Final sharing to `#china-ux-group-internal` still requires explicit selected item numbers and approval in that group chat.
+The legacy Codex Monday-picker automation ID is `weekly-ai-ux-slack-highlights-picker`. Its intended sequence is to run after the website refresh and send the complete candidate picker to review group chat `C0BJTN197PH`. The equivalent Cursor automation has not been verified as active. Final sharing to `#china-ux-group-internal` still requires explicit selected item numbers and approval in that group chat.
 
 1. Confirm the website refresh completed:
 
