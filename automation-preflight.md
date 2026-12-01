@@ -86,7 +86,7 @@ Do **not** commit or push.
 
 ### 1.3 B.Pages CLI & Auth
 
-The Monday refresh publishes to B.Pages artifact `4de2388206` via the finalizer script. The artifact must retain URL `https://bpages.booking.com/048eM/ai-ux-newsletter`, access `booking`, and display title `Wang Zi`.
+The Monday refresh publishes to B.Pages artifact `4de2388206` via the finalizer script. The artifact must retain URL `https://bpages.booking.com/048eM/ai-ux-newsletter`, access `booking`, and display title `AI Newsletter`.
 
 Check CLI exists at `/Users/ymin/.bpages/bin/bpages`, then run non-destructive auth test:
 
@@ -105,7 +105,7 @@ Then rerun `bpages me` and `bpages get 4de2388206`.
 
 | Status | Condition |
 |--------|-----------|
-| PASS | `bpages me` returns user info and `bpages get` returns artifact `4de2388206` with access `booking` and title `Wang Zi` |
+| PASS | `bpages me` returns user info and `bpages get` returns artifact `4de2388206` with access `booking` and title `AI Newsletter` |
 | FAIL | CLI missing, login callback port busy, or auth still fails after one retry |
 
 Do **not** run `bpages update`, `upload`, or `delete`.

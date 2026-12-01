@@ -18,7 +18,7 @@ export const statusPath = path.join(statusDir, 'weekly-refresh-status.json');
 export const defaultBpagesId = '4de2388206';
 export const defaultBpagesUrl = defaultDigestUrl;
 export const defaultBpagesBin = '/Users/ymin/.bpages/bin/bpages';
-export const defaultBpagesTitle = 'Wang Zi';
+export const defaultBpagesTitle = 'AI Newsletter';
 export const defaultSlackReviewerId = 'C0BJTN197PH';
 export { repoRoot };
 
