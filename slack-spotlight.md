@@ -162,7 +162,7 @@ Required display behavior is defined in [`design-spec.md`](design-spec.md). Cont
 - Run the normal internal-content safety review before publishing. Redact credentials, tokens, personal data, or other sensitive values as `[redacted]`; if redaction would materially distort the message, exclude the card instead.
 - Keep `What is the update:` and `Why it's valuable for UXers:` as separate paragraphs.
 - Do not highlight the sender’s name.
-- Keep the Slack icon, `posted by`, author, date, reply count, and `View in Slack` on one metadata line.
+- Keep the Slack icon, `posted by`, author, date, reply count, like count, and `View in Slack` on one metadata line. The like count is the total of the stored parent-message reaction counts.
 - Display the channel name on the 80×80 channel tile.
 - The card opens the stored parent message in a detail dialog; only `View in Slack` opens the original permalink directly.
 

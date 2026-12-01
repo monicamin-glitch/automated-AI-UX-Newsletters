@@ -232,16 +232,18 @@ Metadata uses one continuous row and only shows reply data that is present in a 
 
 ```text
 When a verified reply count exists:
-[Slack icon] posted by [name], date · replies · `View in Slack ↗`
+[Slack icon] posted by [name], date · replies · likes · `View in Slack ↗`
 
 When reply metadata is unavailable:
-[Slack icon] posted by [name], date · `View in Slack ↗`
+[Slack icon] posted by [name], date · likes · `View in Slack ↗`
 ```
 
 - Slack icon is small and authentic.
-- `posted by`, sender, date, and reply count use the same type size, weight, and muted-grey color.
+- `posted by`, sender, date, reply count, and like count use the same type size, weight, and muted-grey color.
 - Do not highlight the sender's name.
 - When available, reply count follows the date; do not place it alone at the end of the card.
+- Like count follows the reply count, or follows the date when no reply count is shown. It reads `1 like` or `N likes`, including `0 likes`.
+- The number is the total of the parent message’s stored reaction counts. A person who adds two different emoji reactions is counted twice, because the stored reactions do not include the individual people.
 - Do not infer or invent reply counts for historical cards. If the source does not include verified reply metadata, omit the reply element and its separator.
 - `View in Slack ↗` is a real anchor nested at the end of the same `.slack-card-meta` row. It follows replies when replies exist and follows the date when they do not. It uses primary-blue text and receives a compact pale-blue rounded background on hover and keyboard focus.
 

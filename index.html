@@ -160,6 +160,8 @@
     .slack-meta-logo { width: 14px; height: 14px; flex: none; }
     .slack-meta-replies { margin-left: 0; color: var(--text-muted); font-size: inherit; font-weight: inherit; white-space: nowrap; }
     .slack-meta-replies::before { content: "·"; margin-right: 7px; color: var(--text-muted); }
+    .slack-meta-likes { margin-left: 0; color: var(--text-muted); font-size: inherit; font-weight: inherit; white-space: nowrap; }
+    .slack-meta-likes::before { content: "·"; margin-right: 7px; color: var(--text-muted); }
     .slack-symbols { position: absolute; width: 0; height: 0; overflow: hidden; }
     .slack-sender-name { font: inherit; color: inherit; }
 
@@ -3833,6 +3835,7 @@
         avatar: getSafeSlackUrl(card.dataset.slackAvatar || ''),
         date: card.dataset.slackDate || visibleDate,
         replyCount: card.dataset.slackReplyCount || readText('.slack-meta-replies'),
+        likeCount: formatSlackLikes(card),
         reactions,
         content: sanitize(hasVerifiedOriginal ? originalMessage : storedDetail || summary),
         context: hasVerifiedOriginal ? 'Original Slack message' : 'Newsletter details — open Slack for the full original'
@@ -3857,6 +3860,25 @@
       event.stopPropagation();
     }
 
+    function formatSlackLikes(card) {
+      let count = 0;
+      const raw = card?.dataset?.slackReactions;
+      if (raw) {
+        try {
+          const parsed = JSON.parse(raw);
+          if (Array.isArray(parsed)) {
+            count = parsed.reduce((sum, reaction) => {
+              const value = Number(reaction?.count);
+              return sum + (Number.isFinite(value) ? value : 0);
+            }, 0);
+          }
+        } catch {
+          count = 0;
+        }
+      }
+      return `${count} ${count === 1 ? 'like' : 'likes'}`;
+    }
+
     function prepareSlackCard(card) {
       const viewModel = normalizeSlackCard(card);
       const preparedCard = card.tagName === 'DIV' ? card : document.createElement('div');
@@ -3879,6 +3901,10 @@
       } else {
         replyMetadata?.remove();
       }
+      const likeMetadata = metadata.querySelector('.slack-meta-likes') || document.createElement('span');
+      likeMetadata.className = 'slack-meta-likes';
+      likeMetadata.textContent = viewModel.likeCount;
+      metadata.appendChild(likeMetadata);
       const directLink = metadata.querySelector('.view-in-slack') || document.createElement('a');
       directLink.className = 'view-in-slack';
       directLink.target = '_blank';
@@ -3898,6 +3924,7 @@
       preparedCard.dataset.slackAvatar = viewModel.avatar;
       preparedCard.dataset.slackDate = viewModel.date;
       preparedCard.dataset.slackReplyCount = viewModel.replyCount;
+      preparedCard.dataset.slackLikeCount = viewModel.likeCount;
       preparedCard.addEventListener('click', event => {
         if (event.target?.closest?.('.view-in-slack')) return;
         openSlackMessageDialog(preparedCard, preparedCard);
