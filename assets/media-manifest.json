@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T05:43:15.309Z",
+  "generatedAt": "2026-12-07T08:23:54.663Z",
   "purpose": "Pre-publish media decisions for the AI x Design Weekly website.",
   "policy": {
     "preferred": [
@@ -15,14 +15,199 @@
     ]
   },
   "summary": {
-    "cards": 270,
+    "cards": 283,
     "errors": 0,
-    "warnings": 59,
+    "warnings": 67,
     "counts": {
-      "embedded-img": 270
+      "embedded-img": 283
     }
   },
   "entries": [
+    {
+      "title": "Design with your team live on the Figma canvas inside ChatGPT",
+      "source": "Figma",
+      "date": "December 3",
+      "url": "https://www.figma.com/release-notes/",
+      "mediaSource": "embedded-img",
+      "localImage": "assets/week49/01-figma-chatgpt-canvas.svg",
+      "youtubeId": "",
+      "dimensions": "1200x675",
+      "sizeBytes": 765,
+      "status": "warning",
+      "issues": [
+        "Generated SVG title-card media. Prefer a source-native hero, screenshot, or cached OG image for public cards."
+      ]
+    },
+    {
+      "title": "Claude's unified experience turns on for Team plans",
+      "source": "Anthropic / Claude",
+      "date": "December 1",
+      "url": "https://support.claude.com/en/articles/18342806-set-up-and-manage-the-new-unified-claude-experience-for-your-team-organization",
+      "mediaSource": "embedded-img",
+      "localImage": "assets/week49/02-claude-unified.svg",
+      "youtubeId": "",
+      "dimensions": "1200x675",
+      "sizeBytes": 776,
+      "status": "warning",
+      "issues": [
+        "Generated SVG title-card media. Prefer a source-native hero, screenshot, or cached OG image for public cards."
+      ]
+    },
+    {
+      "title": "Generating Realistic Mock Data with AI for UX Prototypes",
+      "source": "Nielsen Norman Group",
+      "date": "December 3",
+      "url": "https://www.nngroup.com/videos/generating-realistic-mock-data-with-ai/",
+      "mediaSource": "embedded-img",
+      "localImage": "assets/week49/03-nng-mock-data.jpg",
+      "youtubeId": "",
+      "dimensions": "1200x675",
+      "sizeBytes": 125973,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "title": "Attach videos to the Figma agent",
+      "source": "Figma",
+      "date": "December 4",
+      "url": "https://www.figma.com/release-notes/",
+      "mediaSource": "embedded-img",
+      "localImage": "assets/week49/04-figma-video-attach.svg",
+      "youtubeId": "",
+      "dimensions": "1200x675",
+      "sizeBytes": 759,
+      "status": "warning",
+      "issues": [
+        "Generated SVG title-card media. Prefer a source-native hero, screenshot, or cached OG image for public cards."
+      ]
+    },
+    {
+      "title": "Publish templates and skills to a workspace",
+      "source": "Figma",
+      "date": "November 30",
+      "url": "https://www.figma.com/release-notes/",
+      "mediaSource": "embedded-img",
+      "localImage": "assets/week49/05-figma-workspace-templates.svg",
+      "youtubeId": "",
+      "dimensions": "1200x675",
+      "sizeBytes": 767,
+      "status": "warning",
+      "issues": [
+        "Generated SVG title-card media. Prefer a source-native hero, screenshot, or cached OG image for public cards."
+      ]
+    },
+    {
+      "title": "Projects (beta) for Team and Enterprise plans",
+      "source": "Anthropic / Claude",
+      "date": "November 30",
+      "url": "https://support.claude.com/en/articles/18672918-turn-on-the-new-version-of-projects-for-your-team-or-enterprise-organization",
+      "mediaSource": "embedded-img",
+      "localImage": "assets/week49/06-claude-projects.svg",
+      "youtubeId": "",
+      "dimensions": "1200x675",
+      "sizeBytes": 762,
+      "status": "warning",
+      "issues": [
+        "Generated SVG title-card media. Prefer a source-native hero, screenshot, or cached OG image for public cards."
+      ]
+    },
+    {
+      "title": "Edit plugins directly in ChatGPT",
+      "source": "OpenAI",
+      "date": "December 3",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "mediaSource": "embedded-img",
+      "localImage": "assets/week49/07-openai-edit-plugins.svg",
+      "youtubeId": "",
+      "dimensions": "1200x675",
+      "sizeBytes": 762,
+      "status": "warning",
+      "issues": [
+        "Generated SVG title-card media. Prefer a source-native hero, screenshot, or cached OG image for public cards."
+      ]
+    },
+    {
+      "title": "Dots are now available on Plus and on Pro in the EEA, UK, and Switzerland",
+      "source": "OpenAI",
+      "date": "December 2",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "mediaSource": "embedded-img",
+      "localImage": "assets/week49/08-openai-dots.svg",
+      "youtubeId": "",
+      "dimensions": "1200x675",
+      "sizeBytes": 766,
+      "status": "warning",
+      "issues": [
+        "Generated SVG title-card media. Prefer a source-native hero, screenshot, or cached OG image for public cards."
+      ]
+    },
+    {
+      "title": "Comments are live in Stitch",
+      "source": "Google Stitch",
+      "date": "December 3",
+      "url": "https://stitch.withgoogle.com",
+      "mediaSource": "embedded-img",
+      "localImage": "assets/week49/09-stitch-comments.svg",
+      "youtubeId": "",
+      "dimensions": "1200x675",
+      "sizeBytes": 769,
+      "status": "warning",
+      "issues": [
+        "Generated SVG title-card media. Prefer a source-native hero, screenshot, or cached OG image for public cards."
+      ]
+    },
+    {
+      "title": "My AI video stack: 5 workflows with Gemini 4 Neon and Claude Opus 5.5",
+      "source": "Lenny’s Newsletter",
+      "date": "November 30",
+      "url": "https://www.lennysnewsletter.com/p/my-ai-video-stack-5-workflows-with",
+      "mediaSource": "embedded-img",
+      "localImage": "assets/week49/10-lenny-ai-video-stack.jpg",
+      "youtubeId": "",
+      "dimensions": "728x364",
+      "sizeBytes": 40004,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "title": "Google in the AI Era",
+      "source": "Google Design",
+      "date": "December 1",
+      "url": "https://design.google/library/google-ai-era-visual-identity",
+      "mediaSource": "embedded-img",
+      "localImage": "assets/week49/11-google-design-ai-era.png",
+      "youtubeId": "",
+      "dimensions": "1200x630",
+      "sizeBytes": 223775,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "title": "We trust AI now. We just want someone to blame when it's wrong.",
+      "source": "UX Collective",
+      "date": "December 3",
+      "url": "https://uxdesign.cc/we-trust-ai-now-we-just-want-someone-to-blame-when-its-wrong-862ee52597a8",
+      "mediaSource": "embedded-img",
+      "localImage": "assets/week49/12-uxc-trust-blame.jpeg",
+      "youtubeId": "",
+      "dimensions": "1024x572",
+      "sizeBytes": 85871,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "title": "Stop Prompting. Build Design Agents in Claude Code Instead",
+      "source": "YouTube",
+      "date": "December 1",
+      "url": "https://www.youtube.com/watch?v=VsIM11iPErQ",
+      "mediaSource": "embedded-img",
+      "localImage": "assets/week49/13-youtube-design-agents.jpg",
+      "youtubeId": "",
+      "dimensions": "1280x720",
+      "sizeBytes": 330055,
+      "status": "ok",
+      "issues": []
+    },
     {
       "title": "Figma's agent is now in FigJam and Slides",
       "source": "Figma",

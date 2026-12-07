@@ -1,5 +1,17 @@
 # Update Notes
 
+## 2026-12-07
+
+### Week 49 refresh
+
+- Promoted Week 49 (November 30 – December 6, 2026) to Latest Week from the published Week 48 baseline. Archived Week 48 intact as `week-report-2026-W48`. Resources Hub and Learning Plan were preserved. The likes count from 710f104 renders on the new cards from their stored reactions.
+- Internal cards: Fabric Agents v2 preview (#genai_engineering), Showroom launch (#genai_engineering), Xray 1.0 (#ai-for-ux), Designing-with-AI playbook (#design), Juno accessibility requirements + reporter (#genai_engineering), AI+ Summit Shanghai week (#dev-china), Cursor renamed Grok Build (#mp-ai-engineering), self-hosted Grok Build KVM agents guide (#cursor_ai_cost_saving_pilot_program), Pi coding agent approved on the gateway (#dev-china), bui-text-styles skill (#ai-for-ux).
+- Popular topics, ranked by mentions then channel spread: Agent Fabric (14, 4 channels), AI+ Summit Shanghai (10, 2), Grok Build (10, 3), Showroom (3, 3), Designing with AI Playbook (3, 3).
+- External cards: Figma canvas live in ChatGPT, Claude unified experience for Team, NN/g realistic mock data video, Figma video attachments, Figma workspace templates and skills, Claude Projects beta, ChatGPT direct plugin editing, ChatGPT dots expansion, Stitch canvas comments, Lenny’s AI video stack, Google in the AI Era, UX Collective trust-and-blame essay, and the Build Design Agents tutorial. Top 3 are the Figma-in-ChatGPT canvas, the Claude unified experience, and the NN/g mock-data video.
+- Checked with no qualifying new card: #mp-tpch-ai-guild-weekly, #ai-studio-updates, #ai-gateway-updates, #design-language, #uxw-genai, and #conversational-ai-traveller-all-ux had no in-range messages; #design-systems and #fabric-support carried support traffic plus Showroom evidence folded into its card. #ai-design-curriculum was not found as a public channel. diagnose-et-tracking scored 8 but was kept on the watchlist this week (audience is experiment-running engineers/analysts); Digital Brain, the unmerged cache-cost hook, the 128GB local-LLM proposal, and the AMA governance follow-ups are also on the watchlist.
+- External sources with no new qualifying card: Miro (December roundup repeats the Week 47 Sidekick BPMN feature; the community updates are not AI), Bolt (plan/packaging changes only), and Google PAIR (evergreen). RSS sources were parsed from raw feeds with dates; every in-range feed item is either a card or a documented skip in the checkpoint (gate: 0 errors, 0 warnings).
+- Public cards keep newsletter summaries. Verified parent messages are stored in the private Week 49 checkpoint.
+
 ## 2026-11-30
 
 ### Week 48 refresh
