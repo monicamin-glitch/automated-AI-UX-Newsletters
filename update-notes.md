@@ -1,5 +1,18 @@
 # Update Notes
 
+## 2026-12-14
+
+### Week 50 refresh
+
+- Promoted Week 50 (December 7 – 13, 2026) to Latest Week from the published Week 49 baseline. Archived Week 49 intact as `week-report-2026-W49`. Resources Hub and Learning Plan were preserved. Coverage gate passed with 0 errors before the build.
+- Internal cards: high-fidelity prototyping workflow thread (#ai-for-ux), AI Studio new homepage (#ai-studio-updates), Fabric desktop usage dashboard (#genai_engineering), Media Library MCP for Bynder assets (#ai-for-ux), Fabric ux-writer Profiles pilot (#uxw-genai), AI travel-planning UX awareness page (#ai-uxers-of-fintech), AI+ Summit Drive library (#ai-for-ux), Cursor pilot Q&A section (#cursor_ai_cost_saving_pilot_program), and Project Lightning becoming a 2027 company priority (#genai_engineering).
+- Popular topics, ranked by mentions then channel spread: Cursor (6, 2 channels), Media Library MCP (5, 1), Fabric (3, 3), Figma Make (3, 1), AI Studio (1, 1).
+- External cards: Figma's prototype-with-more-creative-control bundle, Claude Duet out of research preview, GPT-6.3 Astra, Claude Tag GA in Slack, Stitch Loop visual mockup cards, Miro's product vision, NN/g's 6 core AI-for-UX proficiencies, Lenny's Jeff Patton episode, Lenny's Metaview 90% adoption episode, and OpenAI's Advanced/Standard Voice retirement. Top 3 are the Figma prototyping bundle, Claude Duet, and GPT-6.3 Astra.
+- Checked with no qualifying new card: #mp-ai-engineering, #mp-tpch-ai-guild-weekly, #ai-gateway-updates, #design-language, #ai-design-curriculum, #conversational-ai-traveller-all-ux, and #china-ai-sdlc had no in-range messages; #dev-china carried ticket/rollout/network support traffic; #design carried non-AI IDV discussion and surveys; #design-systems carried partner-image and flag support traffic. CoWork 101/201 training logistics, the 'agents' body' explainer, and the AI-ready-docs page stayed on the watchlist.
+- External sources with no new qualifying card: Bolt (newest official notes cover Nov 30–Dec 6; Dec 7 mobile prompting is X-only), Google PAIR (no dated in-window publication), Google Design ('Google in the AI Era' published ~Dec 2 and was already carded in Week 49), YouTube (the in-window Figma video demos the same Dec 10 release, folded into the Figma card), Community / UX Collective (Dec 7 issue is the weekly aggregate, skipped by convention). Miro's restructuring announcement was skipped as company news.
+- Media: four source-native images (Figma's official prototyping-demo thumbnail, Miro's vision cover, NN/g's article illustration, both Lenny OG images) and five restrained local fallbacks (Duet, Astra, Claude Tag, Stitch Loop, voice retirement). Public cards keep newsletter summaries; verified parent messages are stored in the private checkpoint with 9 new originals.
+- Publication: commit 12b3881 pushed to main; B.Pages artifact 4de2388206 updated with title AI Newsletter and access booking after freeing the stuck SSO callback port 8980; the finalizer Slack notification failed with the known invalid token and was not retried.
+
 ## 2026-12-07
 
 ### Week 49 refresh
