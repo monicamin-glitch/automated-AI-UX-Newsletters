@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T08:23:54.663Z",
+  "generatedAt": "2026-12-14T05:46:10.842Z",
   "purpose": "Pre-publish media decisions for the AI x Design Weekly website.",
   "policy": {
     "preferred": [
@@ -15,14 +15,154 @@
     ]
   },
   "summary": {
-    "cards": 283,
+    "cards": 293,
     "errors": 0,
-    "warnings": 67,
+    "warnings": 72,
     "counts": {
-      "embedded-img": 283
+      "embedded-img": 293
     }
   },
   "entries": [
+    {
+      "title": "Prototype with more creative control",
+      "source": "Figma",
+      "date": "December 10",
+      "url": "https://www.figma.com/release-notes/",
+      "mediaSource": "embedded-img",
+      "localImage": "assets/week50/01-figma-prototype-agent.jpg",
+      "youtubeId": "",
+      "dimensions": "1280x720",
+      "sizeBytes": 181540,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "title": "Claude Duet is out of research preview",
+      "source": "Anthropic / Claude",
+      "date": "December 10",
+      "url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+      "mediaSource": "embedded-img",
+      "localImage": "assets/week50/02-claude-duet.svg",
+      "youtubeId": "",
+      "dimensions": "1200x675",
+      "sizeBytes": 791,
+      "status": "warning",
+      "issues": [
+        "Generated SVG title-card media. Prefer a source-native hero, screenshot, or cached OG image for public cards."
+      ]
+    },
+    {
+      "title": "GPT-6.3 Astra in ChatGPT",
+      "source": "OpenAI",
+      "date": "December 11",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "mediaSource": "embedded-img",
+      "localImage": "assets/week50/03-openai-gpt63-astra.svg",
+      "youtubeId": "",
+      "dimensions": "1200x675",
+      "sizeBytes": 773,
+      "status": "warning",
+      "issues": [
+        "Generated SVG title-card media. Prefer a source-native hero, screenshot, or cached OG image for public cards."
+      ]
+    },
+    {
+      "title": "Claude Tag is now generally available in Slack",
+      "source": "Anthropic / Claude",
+      "date": "December 8",
+      "url": "https://support.claude.com/en/articles/12138966-release-notes",
+      "mediaSource": "embedded-img",
+      "localImage": "assets/week50/04-claude-tag-slack.svg",
+      "youtubeId": "",
+      "dimensions": "1200x675",
+      "sizeBytes": 774,
+      "status": "warning",
+      "issues": [
+        "Generated SVG title-card media. Prefer a source-native hero, screenshot, or cached OG image for public cards."
+      ]
+    },
+    {
+      "title": "Stitch Loop suggestions now show visual mockup cards",
+      "source": "Google Stitch",
+      "date": "December 10",
+      "url": "https://stitch.google.com/loop",
+      "mediaSource": "embedded-img",
+      "localImage": "assets/week50/05-stitch-loop-mockups.svg",
+      "youtubeId": "",
+      "dimensions": "1200x675",
+      "sizeBytes": 779,
+      "status": "warning",
+      "issues": [
+        "Generated SVG title-card media. Prefer a source-native hero, screenshot, or cached OG image for public cards."
+      ]
+    },
+    {
+      "title": "Miro's product vision: Where we're headed next",
+      "source": "Miro",
+      "date": "December 7",
+      "url": "https://miro.com/blog/miro-product-vision-where-headed-next/",
+      "mediaSource": "embedded-img",
+      "localImage": "assets/week50/06-miro-2027-vision.png",
+      "youtubeId": "",
+      "dimensions": "1024x569",
+      "sizeBytes": 95847,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "title": "AI for UX: Getting Started with 6 Core Proficiencies",
+      "source": "Nielsen Norman Group",
+      "date": "December 11",
+      "url": "https://www.nngroup.com/articles/ai-ux-getting-started/",
+      "mediaSource": "embedded-img",
+      "localImage": "assets/week50/07-nng-ai-ux-proficiencies.png",
+      "youtubeId": "",
+      "dimensions": "4000x2094",
+      "sizeBytes": 198624,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "title": "A grounding conversation on what AI is not changing | Jeff Patton",
+      "source": "Lenny’s Newsletter",
+      "date": "December 13",
+      "url": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
+      "mediaSource": "embedded-img",
+      "localImage": "assets/week50/08-lenny-jeff-patton.jpg",
+      "youtubeId": "",
+      "dimensions": "1200x600",
+      "sizeBytes": 131849,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "title": "How Metaview hit 90% AI adoption company-wide | Nick Mayhew",
+      "source": "Lenny’s Newsletter",
+      "date": "December 9",
+      "url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
+      "mediaSource": "embedded-img",
+      "localImage": "assets/week50/09-lenny-metaview-adoption.jpg",
+      "youtubeId": "",
+      "dimensions": "728x364",
+      "sizeBytes": 43235,
+      "status": "ok",
+      "issues": []
+    },
+    {
+      "title": "Advanced and Standard Voice retired; GPT-Live is the default",
+      "source": "OpenAI",
+      "date": "December 11",
+      "url": "https://help.openai.com/en/articles/20001638-retiring-advanced-and-standard-voice-in-chatgpt",
+      "mediaSource": "embedded-img",
+      "localImage": "assets/week50/10-openai-voice-retirement.svg",
+      "youtubeId": "",
+      "dimensions": "1200x675",
+      "sizeBytes": 772,
+      "status": "warning",
+      "issues": [
+        "Generated SVG title-card media. Prefer a source-native hero, screenshot, or cached OG image for public cards."
+      ]
+    },
     {
       "title": "Design with your team live on the Figma canvas inside ChatGPT",
       "source": "Figma",
